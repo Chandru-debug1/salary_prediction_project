@@ -1,0 +1,34 @@
+Salary Range Prediction
+Our partner, a leading HR solutions provider committed to optimizing talent acquisition processes for businesses across various industries. Their innovative approach combines cutting-edge technology with strategic insights to streamline recruitment and enhance workforce efficiency.
+
+They are launching this project to develop a predictive model for estimating salary ranges for job listings as part of their ongoing efforts to revolutionize talent management. This project aims to leverage historical job data provided by our partners to predict both minimum and maximum salary ranges accurately for a given posting.
+
+Project Benefits:
+
+Enhanced Recruitment Process: By accurately predicting salary ranges, recruiters can better align job postings with market standards, attracting top-tier talent while optimizing hiring costs.
+Improved Candidate Experience: Providing transparent salary expectations upfront can significantly enhance candidate engagement and satisfaction, leading to higher acceptance rates.
+Strategic Decision-Making: Access to reliable salary forecasts empowers HR professionals and organizational leaders to make informed decisions regarding budget allocation and resource planning.
+Deliverables:
+
+Predictive Model: Develop a machine learning algorithm capable of forecasting minimum and maximum salary ranges based on job attributes such as title, category, and location.
+(Optional) Interactive Dashboard: Create a dashboard that allows the client to interact with the data and interpret the data using visualizations.
+Documentation: Prepare comprehensive documentation outlining the methodology, data sources, and technical specifications of the predictive model.
+Success Criteria:
+
+Achieve a high accuracy rate in predicting salary ranges based on historical data.
+Build a scalable and efficient solution capable of processing large volumes of job listings.
+Receive positive feedback from internal stakeholders regarding the usability and effectiveness of the predictive model.
+Project Guidelines:
+
+Timeline: Please ensure timely completion and submission of the project deliverables by the given deadline.
+Research Methodology: Dive into the provided dataset and explore the relationships between different features. Implement and compare the performance of chosen algorithms on the dataset. Fine-tune the best performing model to maximize its prediction accuracy. Research and propose various machine learning algorithms suitable for the project.
+Report Structure: Document the entire process, including code, results, and key decisions taken. Prepare a final presentation to showcase your findings and recommendations.
+Actionable Recommendations: Ensure that your recommendations are actionable and supported by evidence from your research findings.
+Professionalism: Maintain a high level of professionalism in your communication and deliverables. Use proper formatting, grammar, and citation practices in your report.
+Data: The data shared with you is not to be uploaded publicly on any platform(github,kaggle,etc). Feel free to incorporate any other data 'IN ADDITION' to the dataset provided.
+Submission:
+
+Submit your Jupyter notebook containing your analysis and model training.
+Submit your final report as a .doc or PowerPoint Presentation.
+(Optional) Submit your Power BI or Tableau dashboard.
+NOTE: Create a zip file of the above mentioned for the final submission.
